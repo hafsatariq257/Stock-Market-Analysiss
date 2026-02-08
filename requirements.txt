@@ -1,0 +1,6 @@
+streamlit
+plotly
+pandas
+seaborn
+yfinance
+python-dotenv
